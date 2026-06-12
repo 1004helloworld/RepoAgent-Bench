@@ -24,19 +24,6 @@
   - Anthropic 兼容 Messages API
   - DeepSeek Anthropic 兼容 API
 
-## 使用截图
-
-CLI 帮助信息：
-
-![repoagent help](assets/screenshots/repoagent-help.png)
-
-启动界面：
-
-![repoagent start](assets/screenshots/repoagent-start.png)
-
-REPL 内置命令与会话路径：
-
-![repoagent repl](assets/screenshots/repoagent-repl.png)
 
 ## 安装
 
